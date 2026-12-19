@@ -1,0 +1,16 @@
+# Variáveis de ambiente (nunca subir credenciais)
+.env
+.env.*
+!.env.example
+
+# Executáveis e arquivos compilados em C
+*.exe
+*.out
+*.o
+*.obj
+
+# Arquivo de ranking gerado localmente
+tempos.bin
+
+# Configurações locais do editor
+.vscode/
